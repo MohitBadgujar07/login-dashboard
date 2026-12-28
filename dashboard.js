@@ -16,8 +16,8 @@ grades.addEventListener("click", () => {
     window.location.href = "grades.html";
 });
 
-// const schedule = document.querySelector(".option-button1");
+const schedule = document.querySelector(".option-button1");
 
-// schedule.addEventListener("click", () => {
-//     window.location.href = "schedule.html";
-// });
+schedule.addEventListener("click", () => {
+    window.location.href = "schedule.html";
+});
