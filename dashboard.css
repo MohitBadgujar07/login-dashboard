@@ -78,7 +78,7 @@ body {
     padding: 30px 12%;
 }
 
-.option-button {
+.option-button1 {
     background-color: #1e3a5f;
     color: white;
     border: none;
@@ -90,6 +90,39 @@ body {
     transition: 0.3s;
 }
 
+.option-button4 {
+    background-color: #1e3a5f;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 40px 20px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.option-button3 {
+    background-color: #1e3a5f;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 40px 20px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.option-button2 {
+    background-color: #1e3a5f;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 40px 20px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
 .option-button:hover {
     background-color: #315b89;
     transform: translateY(-4px);
